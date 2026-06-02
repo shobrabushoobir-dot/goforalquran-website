@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Go For Al-Qur'an</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f8fafc;
+    text-align:center;
+}
+
+.hero{
+    padding:100px 20px;
+}
+
+h1{
+    font-size:48px;
+    color:#0f172a;
+}
+
+p{
+    font-size:20px;
+    color:#475569;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:#0ea5a4;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>Go For Al-Qur'an</h1>
+
+<p>
+Grow With Quran — Belajar Al-Qur'an dan Islam dari sumber yang shahih
+</p>
+
+<a href="#" class="btn">
+Mulai Belajar
+</a>
+
+</section>
+
+</body>
+</html>
